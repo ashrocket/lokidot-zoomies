@@ -1,0 +1,3677 @@
+{
+  "format": "PROPOSED",
+  "status": "Proposed new format. Not validated by the existing validator (base-sheet only) and not approved or enabled in any app.",
+  "character": "Whippet, from the line-drawn reference: clean dark linework on transparent background, no shading.",
+  "method": "Frames are drawn procedurally from one 3D-rigged whippet model (Python, pycairo, shapely) and rendered straight into 192x208 cells: one shared scale, one camera (10 deg above horizontal, orthographic), one paw baseline. No image generator was used, so every turn and facing is a real 3D rotation of the same model.",
+  "render": {
+    "scale_px_per_withers_height": 85.1,
+    "camera_elevation_deg": 10,
+    "outline_px": 2.3,
+    "detail_line_px": 1.4,
+    "cell_padding_px": 6,
+    "ink_rgb": [
+      18,
+      18,
+      18
+    ],
+    "body_fill": "opaque white inside the outline"
+  },
+  "timing": {
+    "frame_ms": 120,
+    "fps": 8.33,
+    "loop": true
+  },
+  "paw_ground_anchor": {
+    "value": 198,
+    "unit": "px",
+    "axis": "cell-local Y, from the top of the cell",
+    "measured_as": "The rig's ground plane projected at the dog's root (centre of the torso) for every frame. Paws of the near-side legs sit up to about 2 px below this line and far-side paws up to about 2 px above it because the camera looks down 10 deg; the outline adds about 1 px. Per-frame lowest opaque pixels are listed for each animation.",
+    "anchor_x": 96
+  },
+  "sheets": [
+    {
+      "sheet": "whippet-base-sheet-1536x2288.png",
+      "width": 1536,
+      "height": 2288,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 11,
+      "cell": [
+        192,
+        208
+      ],
+      "animations": [
+        {
+          "row": 1,
+          "name": "Idle",
+          "key": "idle",
+          "frame_count": 6,
+          "facing": "right",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              1,
+              2
+            ],
+            "mean_abs_rgba_diff": 0.9
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 0,
+              "col": 0,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 1,
+              "row": 0,
+              "col": 1,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 0,
+              "col": 2,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 0,
+              "col": 3,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 4,
+              "row": 0,
+              "col": 4,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 5,
+              "row": 0,
+              "col": 5,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/01-idle.gif",
+            "frames": 6,
+            "expected_frames": 6,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 2,
+          "name": "Running right",
+          "key": "run_right",
+          "frame_count": 8,
+          "facing": "right",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              3,
+              4
+            ],
+            "mean_abs_rgba_diff": 7.65
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 1,
+              "col": 0,
+              "yaw_deg": 0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": false,
+              "lowest_opaque_y": 187,
+              "min_margin_px": 13
+            },
+            {
+              "frame": 1,
+              "row": 1,
+              "col": 1,
+              "yaw_deg": 0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 1,
+              "col": 2,
+              "yaw_deg": 0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 1,
+              "col": 3,
+              "yaw_deg": 0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 4,
+              "row": 1,
+              "col": 4,
+              "yaw_deg": 0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": false,
+              "lowest_opaque_y": 197,
+              "min_margin_px": 10
+            },
+            {
+              "frame": 5,
+              "row": 1,
+              "col": 5,
+              "yaw_deg": 0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 6,
+              "row": 1,
+              "col": 6,
+              "yaw_deg": 0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 7,
+              "row": 1,
+              "col": 7,
+              "yaw_deg": 0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": false,
+              "lowest_opaque_y": 192,
+              "min_margin_px": 12
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/02-run_right.gif",
+            "frames": 8,
+            "expected_frames": 8,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 3,
+          "name": "Running left",
+          "key": "run_left",
+          "frame_count": 8,
+          "facing": "left",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              3,
+              4
+            ],
+            "mean_abs_rgba_diff": 7.61
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 2,
+              "col": 0,
+              "yaw_deg": 180,
+              "facing": "left",
+              "nose_side_in_pixels": "left",
+              "grounded": false,
+              "lowest_opaque_y": 187,
+              "min_margin_px": 13
+            },
+            {
+              "frame": 1,
+              "row": 2,
+              "col": 1,
+              "yaw_deg": 180,
+              "facing": "left",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 2,
+              "col": 2,
+              "yaw_deg": 180,
+              "facing": "left",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 2,
+              "col": 3,
+              "yaw_deg": 180,
+              "facing": "left",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 4,
+              "row": 2,
+              "col": 4,
+              "yaw_deg": 180,
+              "facing": "left",
+              "nose_side_in_pixels": "left",
+              "grounded": false,
+              "lowest_opaque_y": 197,
+              "min_margin_px": 10
+            },
+            {
+              "frame": 5,
+              "row": 2,
+              "col": 5,
+              "yaw_deg": 180,
+              "facing": "left",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 6,
+              "row": 2,
+              "col": 6,
+              "yaw_deg": 180,
+              "facing": "left",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 7,
+              "row": 2,
+              "col": 7,
+              "yaw_deg": 180,
+              "facing": "left",
+              "nose_side_in_pixels": "left",
+              "grounded": false,
+              "lowest_opaque_y": 192,
+              "min_margin_px": 12
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/03-run_left.gif",
+            "frames": 8,
+            "expected_frames": 8,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 4,
+          "name": "Waving",
+          "key": "waving",
+          "frame_count": 4,
+          "facing": "right (three-quarter, turned 30 deg toward viewer)",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              1,
+              2
+            ],
+            "mean_abs_rgba_diff": 1.64
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 3,
+              "col": 0,
+              "yaw_deg": 30,
+              "facing": "right, three-quarter toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 1,
+              "row": 3,
+              "col": 1,
+              "yaw_deg": 30,
+              "facing": "right, three-quarter toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 3,
+              "col": 2,
+              "yaw_deg": 30,
+              "facing": "right, three-quarter toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 3,
+              "col": 3,
+              "yaw_deg": 30,
+              "facing": "right, three-quarter toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/04-waving.gif",
+            "frames": 4,
+            "expected_frames": 4,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 5,
+          "name": "Jumping",
+          "key": "jumping",
+          "frame_count": 5,
+          "facing": "right",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              2,
+              3
+            ],
+            "mean_abs_rgba_diff": 24.57
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 4,
+              "col": 0,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 1,
+              "row": 4,
+              "col": 1,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 4,
+              "col": 2,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": false,
+              "lowest_opaque_y": 146,
+              "min_margin_px": 20
+            },
+            {
+              "frame": 3,
+              "row": 4,
+              "col": 3,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": false,
+              "lowest_opaque_y": 190,
+              "min_margin_px": 17
+            },
+            {
+              "frame": 4,
+              "row": 4,
+              "col": 4,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/05-jumping.gif",
+            "frames": 5,
+            "expected_frames": 5,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 6,
+          "name": "Failed/disappointed",
+          "key": "failed",
+          "frame_count": 8,
+          "facing": "right",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              6,
+              7
+            ],
+            "mean_abs_rgba_diff": 1.0
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 5,
+              "col": 0,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 1,
+              "row": 5,
+              "col": 1,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 5,
+              "col": 2,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 5,
+              "col": 3,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 4,
+              "row": 5,
+              "col": 4,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 5,
+              "row": 5,
+              "col": 5,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 6,
+              "row": 5,
+              "col": 6,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 7,
+              "row": 5,
+              "col": 7,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/06-failed.gif",
+            "frames": 8,
+            "expected_frames": 8,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 7,
+          "name": "Waiting",
+          "key": "waiting",
+          "frame_count": 6,
+          "facing": "right (turned 15 deg toward viewer)",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              0,
+              1
+            ],
+            "mean_abs_rgba_diff": 0.35
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 6,
+              "col": 0,
+              "yaw_deg": 15,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 1,
+              "row": 6,
+              "col": 1,
+              "yaw_deg": 15,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 6,
+              "col": 2,
+              "yaw_deg": 15,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 6,
+              "col": 3,
+              "yaw_deg": 15,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 4,
+              "row": 6,
+              "col": 4,
+              "yaw_deg": 15,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 5,
+              "row": 6,
+              "col": 5,
+              "yaw_deg": 15,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/07-waiting.gif",
+            "frames": 6,
+            "expected_frames": 6,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 8,
+          "name": "Working/thinking",
+          "key": "working",
+          "frame_count": 6,
+          "facing": "right (turned 10 deg toward viewer)",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              4,
+              5
+            ],
+            "mean_abs_rgba_diff": 0.31
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 7,
+              "col": 0,
+              "yaw_deg": 10,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 1,
+              "row": 7,
+              "col": 1,
+              "yaw_deg": 10,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 7,
+              "col": 2,
+              "yaw_deg": 10,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 7,
+              "col": 3,
+              "yaw_deg": 10,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 4,
+              "row": 7,
+              "col": 4,
+              "yaw_deg": 10,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 5,
+              "row": 7,
+              "col": 5,
+              "yaw_deg": 10,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/08-working.gif",
+            "frames": 6,
+            "expected_frames": 6,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 9,
+          "name": "Reviewing/inspecting",
+          "key": "reviewing",
+          "frame_count": 6,
+          "facing": "right",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              2,
+              4
+            ],
+            "mean_abs_rgba_diff": 0.58
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 8,
+              "col": 0,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 7
+            },
+            {
+              "frame": 1,
+              "row": 8,
+              "col": 1,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 7
+            },
+            {
+              "frame": 2,
+              "row": 8,
+              "col": 2,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 7
+            },
+            {
+              "frame": 3,
+              "row": 8,
+              "col": 3,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 7
+            },
+            {
+              "frame": 4,
+              "row": 8,
+              "col": 4,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 7
+            },
+            {
+              "frame": 5,
+              "row": 8,
+              "col": 5,
+              "yaw_deg": 0.0,
+              "facing": "right",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 7
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/09-reviewing.gif",
+            "frames": 6,
+            "expected_frames": 6,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 10,
+          "name": "Head-look directions 1-8",
+          "key": "look_1_8",
+          "frame_count": 8,
+          "facing": "body faces viewer; head 0-157.5 deg clockwise from up",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              1,
+              2
+            ],
+            "mean_abs_rgba_diff": 0.92
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 9,
+              "col": 0,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "centre",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 1,
+              "row": 9,
+              "col": 1,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 9,
+              "col": 2,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 9,
+              "col": 3,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 4,
+              "row": 9,
+              "col": 4,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 5,
+              "row": 9,
+              "col": 5,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 6,
+              "row": 9,
+              "col": 6,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 7,
+              "row": 9,
+              "col": 7,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "right",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/10-look_1_8.gif",
+            "frames": 8,
+            "expected_frames": 8,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        },
+        {
+          "row": 11,
+          "name": "Head-look directions 9-16",
+          "key": "look_9_16",
+          "frame_count": 8,
+          "facing": "body faces viewer; head 180-337.5 deg clockwise from up",
+          "frame_ms": 120,
+          "loop": true,
+          "paw_ground_anchor": {
+            "value": 198,
+            "unit": "px",
+            "grounded_frames_lowest_opaque_y": [
+              199,
+              199,
+              199,
+              199,
+              199,
+              199,
+              199,
+              199
+            ]
+          },
+          "most_similar_frame_pair": {
+            "frames": [
+              0,
+              1
+            ],
+            "mean_abs_rgba_diff": 0.8
+          },
+          "frames": [
+            {
+              "frame": 0,
+              "row": 10,
+              "col": 0,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "centre",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 1,
+              "row": 10,
+              "col": 1,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 2,
+              "row": 10,
+              "col": 2,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 3,
+              "row": 10,
+              "col": 3,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 4,
+              "row": 10,
+              "col": 4,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 5,
+              "row": 10,
+              "col": 5,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 6,
+              "row": 10,
+              "col": 6,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            },
+            {
+              "frame": 7,
+              "row": 10,
+              "col": 7,
+              "yaw_deg": 90,
+              "facing": "toward viewer",
+              "nose_side_in_pixels": "left",
+              "grounded": true,
+              "lowest_opaque_y": 199,
+              "min_margin_px": 8
+            }
+          ],
+          "issues": [],
+          "gif_check": {
+            "file": "base-rows/11-look_9_16.gif",
+            "frames": 8,
+            "expected_frames": 8,
+            "frame_ms": [
+              120
+            ],
+            "loop": "forever",
+            "size": [
+              192,
+              208
+            ],
+            "pass": true
+          }
+        }
+      ],
+      "verification": {
+        "file": "whippet-base-sheet-1536x2288.png",
+        "width": 1536,
+        "height": 2288,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          6,
+          8,
+          8,
+          4,
+          5,
+          8,
+          6,
+          6,
+          6,
+          8,
+          8
+        ],
+        "expected_cells_per_row": [
+          6,
+          8,
+          8,
+          4,
+          5,
+          8,
+          6,
+          6,
+          6,
+          8,
+          8
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      }
+    },
+    {
+      "name": "Full-body turning",
+      "key": "turning",
+      "sheet": "expansion/turning/turning.png",
+      "gif": "expansion/turning/turning.gif",
+      "contact": "expansion/turning/turning-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        8
+      ],
+      "frame_count": 16,
+      "facing": "16 orientations, yaw 0 to 337.5 in 22.5 deg steps: right, toward viewer, left, away",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          4,
+          12
+        ],
+        "mean_abs_rgba_diff": 1.82
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 22.5,
+          "facing": "right, three-quarter toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 45.0,
+          "facing": "right, three-quarter toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 67.5,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 90.0,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "centre",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 112.5,
+          "facing": "left, three-quarter toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 135.0,
+          "facing": "left, three-quarter toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 157.5,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 180.0,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 202.5,
+          "facing": "left, three-quarter away",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 225.0,
+          "facing": "left, three-quarter away",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 247.5,
+          "facing": "away from viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 12,
+          "row": 1,
+          "col": 4,
+          "yaw_deg": 270.0,
+          "facing": "away from viewer",
+          "nose_side_in_pixels": "nose hidden",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 13,
+          "row": 1,
+          "col": 5,
+          "yaw_deg": 292.5,
+          "facing": "right, three-quarter away",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 14,
+          "row": 1,
+          "col": 6,
+          "yaw_deg": 315.0,
+          "facing": "right, three-quarter away",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 15,
+          "row": 1,
+          "col": 7,
+          "yaw_deg": 337.5,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/turning/turning.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          8
+        ],
+        "expected_cells_per_row": [
+          8,
+          8
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/turning/turning.gif",
+        "frames": 16,
+        "expected_frames": 16,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Tight circle running, clockwise",
+      "key": "circle-clockwise",
+      "sheet": "expansion/circle-clockwise/circle-clockwise.png",
+      "gif": "expansion/circle-clockwise/circle-clockwise.gif",
+      "contact": "expansion/circle-clockwise/circle-clockwise-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        8
+      ],
+      "frame_count": 16,
+      "facing": "clockwise seen from above; heading changes 22.5 deg per frame",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          197,
+          200,
+          200,
+          200,
+          200,
+          197,
+          200,
+          200,
+          200,
+          200
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          11,
+          13
+        ],
+        "mean_abs_rgba_diff": 9.02
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 186,
+          "min_margin_px": 13
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 22.5,
+          "facing": "right, three-quarter toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 197,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 45.0,
+          "facing": "right, three-quarter toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 67.5,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 90.0,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 195,
+          "min_margin_px": 12
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 112.5,
+          "facing": "left, three-quarter toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 135.0,
+          "facing": "left, three-quarter toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 157.5,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 194,
+          "min_margin_px": 13
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 180.0,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 186,
+          "min_margin_px": 13
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 202.5,
+          "facing": "left, three-quarter away",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 197,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 225.0,
+          "facing": "left, three-quarter away",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 247.5,
+          "facing": "left, three-quarter away",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 12,
+          "row": 1,
+          "col": 4,
+          "yaw_deg": 270.0,
+          "facing": "away from viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 195,
+          "min_margin_px": 12
+        },
+        {
+          "frame": 13,
+          "row": 1,
+          "col": 5,
+          "yaw_deg": 292.5,
+          "facing": "right, three-quarter away",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 14,
+          "row": 1,
+          "col": 6,
+          "yaw_deg": 315.0,
+          "facing": "right, three-quarter away",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 15,
+          "row": 1,
+          "col": 7,
+          "yaw_deg": 337.5,
+          "facing": "right, three-quarter away",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 194,
+          "min_margin_px": 13
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/circle-clockwise/circle-clockwise.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          8
+        ],
+        "expected_cells_per_row": [
+          8,
+          8
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/circle-clockwise/circle-clockwise.gif",
+        "frames": 16,
+        "expected_frames": 16,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Tight circle running, counterclockwise",
+      "key": "circle-counterclockwise",
+      "sheet": "expansion/circle-counterclockwise/circle-counterclockwise.png",
+      "gif": "expansion/circle-counterclockwise/circle-counterclockwise.gif",
+      "contact": "expansion/circle-counterclockwise/circle-counterclockwise-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        8
+      ],
+      "frame_count": 16,
+      "facing": "counterclockwise seen from above; heading changes 22.5 deg per frame",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          200,
+          200,
+          197,
+          200,
+          199,
+          200,
+          200,
+          197,
+          200,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          11,
+          13
+        ],
+        "mean_abs_rgba_diff": 8.83
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 180.0,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 189,
+          "min_margin_px": 13
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 157.5,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 135.0,
+          "facing": "left, three-quarter toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 112.5,
+          "facing": "left, three-quarter toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 197,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 90.0,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 198,
+          "min_margin_px": 9
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 67.5,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 45.0,
+          "facing": "right, three-quarter toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 22.5,
+          "facing": "right, three-quarter toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 190,
+          "min_margin_px": 17
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 189,
+          "min_margin_px": 13
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 337.5,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 315.0,
+          "facing": "right, three-quarter away",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 292.5,
+          "facing": "right, three-quarter away",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 197,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 12,
+          "row": 1,
+          "col": 4,
+          "yaw_deg": 270.0,
+          "facing": "away from viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 198,
+          "min_margin_px": 9
+        },
+        {
+          "frame": 13,
+          "row": 1,
+          "col": 5,
+          "yaw_deg": 247.5,
+          "facing": "away from viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 14,
+          "row": 1,
+          "col": 6,
+          "yaw_deg": 225.0,
+          "facing": "left, three-quarter away",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 15,
+          "row": 1,
+          "col": 7,
+          "yaw_deg": 202.5,
+          "facing": "left, three-quarter away",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 190,
+          "min_margin_px": 17
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/circle-counterclockwise/circle-counterclockwise.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          8
+        ],
+        "expected_cells_per_row": [
+          8,
+          8
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/circle-counterclockwise/circle-counterclockwise.gif",
+        "frames": 16,
+        "expected_frames": 16,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Prancing hops, right",
+      "key": "prance-right",
+      "sheet": "expansion/prance-right/prance-right.png",
+      "gif": "expansion/prance-right/prance-right.gif",
+      "contact": "expansion/prance-right/prance-right-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        4
+      ],
+      "frame_count": 12,
+      "facing": "right",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          0,
+          11
+        ],
+        "mean_abs_rgba_diff": 3.25
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 181,
+          "min_margin_px": 11
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 157,
+          "min_margin_px": 12
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 163,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 195,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/prance-right/prance-right.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          4
+        ],
+        "expected_cells_per_row": [
+          8,
+          4
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/prance-right/prance-right.gif",
+        "frames": 12,
+        "expected_frames": 12,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Prancing hops, left",
+      "key": "prance-left",
+      "sheet": "expansion/prance-left/prance-left.png",
+      "gif": "expansion/prance-left/prance-left.gif",
+      "contact": "expansion/prance-left/prance-left-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        4
+      ],
+      "frame_count": 12,
+      "facing": "left",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          0,
+          11
+        ],
+        "mean_abs_rgba_diff": 3.24
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 181,
+          "min_margin_px": 11
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 157,
+          "min_margin_px": 12
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 163,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 195,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/prance-left/prance-left.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          4
+        ],
+        "expected_cells_per_row": [
+          8,
+          4
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/prance-left/prance-left.gif",
+        "frames": 12,
+        "expected_frames": 12,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Play bow into sprint, right",
+      "key": "playbow-right",
+      "sheet": "expansion/playbow-right/playbow-right.png",
+      "gif": "expansion/playbow-right/playbow-right.gif",
+      "contact": "expansion/playbow-right/playbow-right-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        4
+      ],
+      "frame_count": 12,
+      "facing": "right",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          199,
+          199,
+          200,
+          200,
+          200,
+          199,
+          199,
+          199,
+          199,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          2,
+          3
+        ],
+        "mean_abs_rgba_diff": 1.66
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 197,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 192,
+          "min_margin_px": 12
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/playbow-right/playbow-right.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          4
+        ],
+        "expected_cells_per_row": [
+          8,
+          4
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/playbow-right/playbow-right.gif",
+        "frames": 12,
+        "expected_frames": 12,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Play bow into sprint, left",
+      "key": "playbow-left",
+      "sheet": "expansion/playbow-left/playbow-left.png",
+      "gif": "expansion/playbow-left/playbow-left.gif",
+      "contact": "expansion/playbow-left/playbow-left-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        4
+      ],
+      "frame_count": 12,
+      "facing": "left",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          199,
+          199,
+          200,
+          200,
+          200,
+          199,
+          199,
+          199,
+          199,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          2,
+          3
+        ],
+        "mean_abs_rgba_diff": 1.71
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 200,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 197,
+          "min_margin_px": 10
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 192,
+          "min_margin_px": 12
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/playbow-left/playbow-left.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          4
+        ],
+        "expected_cells_per_row": [
+          8,
+          4
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/playbow-left/playbow-left.gif",
+        "frames": 12,
+        "expected_frames": 12,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Quick skid and reverse, right to left",
+      "key": "skid-right-to-left",
+      "sheet": "expansion/skid-right-to-left/skid-right-to-left.png",
+      "gif": "expansion/skid-right-to-left/skid-right-to-left.gif",
+      "contact": "expansion/skid-right-to-left/skid-right-to-left-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        4
+      ],
+      "frame_count": 12,
+      "facing": "right, turning through the front view, then left",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          2,
+          3
+        ],
+        "mean_abs_rgba_diff": 7.44
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 192,
+          "min_margin_px": 12
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 35,
+          "facing": "right, three-quarter toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 70,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 105,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 140,
+          "facing": "left, three-quarter toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 170,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 187,
+          "min_margin_px": 13
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 180,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/skid-right-to-left/skid-right-to-left.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          4
+        ],
+        "expected_cells_per_row": [
+          8,
+          4
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/skid-right-to-left/skid-right-to-left.gif",
+        "frames": 12,
+        "expected_frames": 12,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Quick skid and reverse, left to right",
+      "key": "skid-left-to-right",
+      "sheet": "expansion/skid-left-to-right/skid-left-to-right.png",
+      "gif": "expansion/skid-left-to-right/skid-left-to-right.gif",
+      "contact": "expansion/skid-left-to-right/skid-left-to-right-contact.png",
+      "width": 1536,
+      "height": 416,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 2,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8,
+        4
+      ],
+      "frame_count": 12,
+      "facing": "left, turning through the front view, then right",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          2,
+          3
+        ],
+        "mean_abs_rgba_diff": 7.46
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 180.0,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 180.0,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": false,
+          "lowest_opaque_y": 192,
+          "min_margin_px": 12
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 180.0,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 180.0,
+          "facing": "left",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 145.0,
+          "facing": "left, three-quarter toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 110.0,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "left",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 75.0,
+          "facing": "toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 40.0,
+          "facing": "right, three-quarter toward viewer",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 8,
+          "row": 1,
+          "col": 0,
+          "yaw_deg": 10.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 9,
+          "row": 1,
+          "col": 1,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 10,
+          "row": 1,
+          "col": 2,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": false,
+          "lowest_opaque_y": 187,
+          "min_margin_px": 13
+        },
+        {
+          "frame": 11,
+          "row": 1,
+          "col": 3,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/skid-left-to-right/skid-left-to-right.png",
+        "width": 1536,
+        "height": 416,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8,
+          4
+        ],
+        "expected_cells_per_row": [
+          8,
+          4
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/skid-left-to-right/skid-left-to-right.gif",
+        "frames": 12,
+        "expected_frames": 12,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    },
+    {
+      "name": "Settle after zoomies",
+      "key": "settle",
+      "sheet": "expansion/settle/settle.png",
+      "gif": "expansion/settle/settle.gif",
+      "contact": "expansion/settle/settle-contact.png",
+      "width": 1536,
+      "height": 208,
+      "mode": "RGBA",
+      "columns": 8,
+      "rows": 1,
+      "cell": [
+        192,
+        208
+      ],
+      "frames_per_row": [
+        8
+      ],
+      "frame_count": 8,
+      "facing": "right",
+      "frame_ms": 120,
+      "fps": 8.33,
+      "loop": true,
+      "paw_ground_anchor": {
+        "value": 198,
+        "unit": "px",
+        "grounded_frames_lowest_opaque_y": [
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199,
+          199
+        ]
+      },
+      "most_similar_frame_pair": {
+        "frames": [
+          6,
+          7
+        ],
+        "mean_abs_rgba_diff": 1.17
+      },
+      "frames": [
+        {
+          "frame": 0,
+          "row": 0,
+          "col": 0,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 6
+        },
+        {
+          "frame": 1,
+          "row": 0,
+          "col": 1,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 7
+        },
+        {
+          "frame": 2,
+          "row": 0,
+          "col": 2,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 3,
+          "row": 0,
+          "col": 3,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 4,
+          "row": 0,
+          "col": 4,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 5,
+          "row": 0,
+          "col": 5,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 6,
+          "row": 0,
+          "col": 6,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        },
+        {
+          "frame": 7,
+          "row": 0,
+          "col": 7,
+          "yaw_deg": 0.0,
+          "facing": "right",
+          "nose_side_in_pixels": "right",
+          "grounded": true,
+          "lowest_opaque_y": 199,
+          "min_margin_px": 8
+        }
+      ],
+      "issues": [],
+      "verification": {
+        "file": "expansion/settle/settle.png",
+        "width": 1536,
+        "height": 208,
+        "mode": "RGBA",
+        "cell": [
+          192,
+          208
+        ],
+        "filled_cells_per_row": [
+          8
+        ],
+        "expected_cells_per_row": [
+          8
+        ],
+        "cells_touching_cell_edge": 0,
+        "has_transparent_background": true,
+        "pass": true
+      },
+      "gif_check": {
+        "file": "expansion/settle/settle.gif",
+        "frames": 8,
+        "expected_frames": 8,
+        "frame_ms": [
+          120
+        ],
+        "loop": "forever",
+        "size": [
+          192,
+          208
+        ],
+        "pass": true
+      }
+    }
+  ],
+  "discrepancies": [
+    "Style: frames are code-drawn linework of a rigged whippet in the reference's style (dark outline, no shading, deep chest, tucked waist, folded rose ears, long curved tail). The reference's hand-drawn muscle lines and ear detail are simplified to an outline plus a few interior lines so they stay legible at 192x208.",
+    "No image generator was used: none available here could take the reference image as input.",
+    "Left-facing prancing and play bow are rendered from the same 3D rig turned 180 deg, not pixel-mirrored copies; the base row 3 run-left is rendered the same way.",
+    "Play bow frames 7-11 reuse the run-right cycle poses 3-7 by design, so the clip hands off into run frame 0. Skid frames 0-1 are run poses 6-7 and frames 10-11 are opposite-direction run poses 0-1, for the same reason.",
+    "Settle frame 7 is identical to base idle frame 0 by design (the spec asks it to end on the base idle pose).",
+    "Prancing frames 0 and 11 are both near-standing so the hop loops; they differ only slightly.",
+    "Subtle loops (idle, waiting, working, settle) move only the head, ears, tail and breathing, so their frames differ by small amounts; see most_similar_frame_pair for each.",
+    "Paw anchor: every grounded frame's lowest opaque pixel is y=199 (ground line 198 plus outline) except circle running (197-200, from banking into the turn) and the deepest play bow frames (200, forearms resting on the ground).",
+    "Head-look rows: the dog sits facing the viewer and the 16 directions are screen directions, 0 deg = up, clockwise in 22.5 deg steps.",
+    "Circle running: clockwise and counterclockwise are defined looking down from above. The camera is level, so the circle shows as the dog swinging left and right around the cell centre while it turns through every heading.",
+    "Expansion GIFs and the extra base-row GIFs are composited on white because GIF cannot store soft transparency; the PNG sheets are transparent.",
+    "Base-row GIFs in base-rows/ are extra previews beyond the 10 GIFs the prompt asks for."
+  ],
+  "verification_summary": {
+    "files_checked": 32,
+    "files_failing": [],
+    "checks": [
+      "exact pixel size",
+      "RGBA mode",
+      "192x208 cells",
+      "filled cells per row vs spec",
+      "no pose touching its cell edge",
+      "transparent background",
+      "GIF frame count, 120 ms per frame, loop forever",
+      "facing: nose pixel side vs the pose bounding box, per frame",
+      "paw baseline: lowest opaque pixel of every grounded frame"
+    ]
+  }
+}
